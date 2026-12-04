@@ -147,6 +147,7 @@ leetcode questions and solutions
 | [0171-excel-sheet-column-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0205-isomorphic-strings) |
 | [0385-mini-parser](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0385-mini-parser) |
 | [0720-longest-word-in-dictionary](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0720-longest-word-in-dictionary) |
 ## Dynamic Programming
@@ -190,6 +191,7 @@ leetcode questions and solutions
 | [0149-max-points-on-a-line](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0205-isomorphic-strings) |
 | [0720-longest-word-in-dictionary](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0720-longest-word-in-dictionary) |
 ## Bidirectional Search
 |  |
