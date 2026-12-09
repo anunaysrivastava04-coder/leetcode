@@ -13,6 +13,7 @@ leetcode questions and solutions
 | [0146-lru-cache](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0148-sort-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
