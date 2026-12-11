@@ -64,6 +64,7 @@ leetcode questions and solutions
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0162-find-peak-element) |
 | [0173-binary-search-tree-iterator](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0173-binary-search-tree-iterator) |
+| [0275-h-index-ii](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0275-h-index-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -127,6 +128,7 @@ leetcode questions and solutions
 | [0189-rotate-array](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0216-combination-sum-iii) |
+| [0275-h-index-ii](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0275-h-index-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0739-daily-temperatures](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0739-daily-temperatures) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/1000-minimum-cost-to-merge-stones) |
