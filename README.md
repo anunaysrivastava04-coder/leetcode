@@ -22,6 +22,7 @@ leetcode questions and solutions
 | [0148-sort-list](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0202-happy-number) |
 ## Stack
 |  |
 | ------- |
@@ -194,6 +195,7 @@ leetcode questions and solutions
 | [0149-max-points-on-a-line](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0202-happy-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0205-isomorphic-strings) |
 | [0720-longest-word-in-dictionary](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0720-longest-word-in-dictionary) |
 ## Bidirectional Search
@@ -274,6 +276,7 @@ leetcode questions and solutions
 | [0171-excel-sheet-column-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0202-happy-number) |
 ## Geometry
 |  |
 | ------- |
@@ -341,4 +344,8 @@ leetcode questions and solutions
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0187-repeated-dna-sequences) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/anunaysrivastava04-coder/leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
